@@ -123,6 +123,7 @@ def render_video(plan, uploaded_images, voice_name, seconds_per_scene):
                 d0.line((0,y,width,y), fill=col)
             d0.ellipse((430, 180, 850, 600), fill=(30, 90, 110))
             d0.ellipse((-160, 650, 310, 1120), fill=(40, 65, 110))
+        canvas = canvas.convert("RGBA")
         draw = ImageDraw.Draw(canvas)
         draw.text((width//2, 170), rtl(plan["title"]), font=title_font, fill="white", anchor="mm", stroke_width=1, stroke_fill="#142536")
         draw.rounded_rectangle((45, 870, width-45, 1195), radius=28, fill=(5, 16, 29, 225))
